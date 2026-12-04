@@ -1,10 +1,10 @@
-# 📡 Identificador de Radar Automático
+# Identificador de Radar Automático
 
 Dispositivo compacto para o painel do carro que **avisa quando você se aproxima de um radar de velocidade**, mostra o limite da via numa tela redonda e bipa cada vez mais rápido se você estiver acima do limite.
 
 > **Status:** projeto em desenvolvimento. O hardware foi todo modelado em 3D e as peças estão sendo compradas; o firmware ainda não foi escrito.
 
-## 🕹️ Protótipo 3D interativo
+## Protótipo 3D interativo
 
 **[▶ Abrir o modelo 3D no navegador](https://thuts071.github.io/identificador-radar/)**
 
@@ -17,7 +17,7 @@ No modelo dá para:
 - **simular a aproximação de um radar**: a tela mostra a placa de limite, a distância e o arco que vai fechando, com o bipe progressivo;
 - ajustar o suporte articulado (inclinação de 25° a 75° e extensão de 15 mm).
 
-## ⚙️ Como funciona
+## Como funciona
 
 ```
 GPS BN-220 ──UART──► ESP32-C3 ──SPI──► Tela redonda GC9A01
@@ -35,7 +35,7 @@ GPS BN-220 ──UART──► ESP32-C3 ──SPI──► Tela redonda GC9A01
 
 **Importante:** o aparelho **não detecta sinal de radar**. Ele só compara a posição do GPS com um banco público de localizações, o mesmo princípio do Waze. Detectores de radar são proibidos pelo CTB; este projeto não é um.
 
-## 🧰 Materiais
+## Materiais
 
 | Componente | Modelo | Função |
 |---|---|---|
@@ -53,7 +53,7 @@ GPS BN-220 ──UART──► ESP32-C3 ──SPI──► Tela redonda GC9A01
 
 Custo estimado para montar: **R$ 200 a 360**.
 
-## 🔌 Pinagem (ESP32-C3 Super Mini)
+## Pinagem (ESP32-C3 Super Mini)
 
 | Componente | Pino | ESP32-C3 |
 |---|---|---|
@@ -69,7 +69,7 @@ Custo estimado para montar: **R$ 200 a 360**.
 - **OpenStreetMap** (`highway=speed_camera`) para completar as cidades
 - Um script em Python filtra só os radares ativos, remove duplicados e gera um arquivo binário compacto (12 bytes por radar: 30 mil radares ≈ 360 KB) gravado na flash do ESP.
 
-## 🛣️ Próximos passos
+## Próximos passos
 
 - [x] Definir componentes e pinagem
 - [x] Modelar a carcaça e o suporte em 3D
@@ -79,11 +79,11 @@ Custo estimado para montar: **R$ 200 a 360**.
 - [ ] Interface da tela
 - [ ] Imprimir a carcaça e instalar no carro
 
-## 🧠 O que estou aprendendo
+## O que estou aprendendo
 
 Sistemas embarcados com ESP32, comunicação UART e SPI, leitura de GPS (NMEA/UBX), geolocalização (distância e rumo entre coordenadas), tratamento de dados abertos e projeto de carcaça para impressão 3D.
 
-## 👤 Autor
+## Autor
 
 **Arthur Pereira dos Santos**, estudante de Engenharia da Computação no UniCEUB
 [LinkedIn](https://www.linkedin.com/in/arthurps) · [Portfólio](https://thuts071.github.io/portfolio_arthurps)
